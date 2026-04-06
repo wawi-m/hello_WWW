@@ -1,0 +1,12 @@
+rails new hello_WWW
+cd hello_WWW
+rails server
+http://localhost:3000
+
+#always run rails app
+run bundle install
+
+rails generate scaffold pioneer first_name:string last_name:string
+rake db:migrate
+rails server
+http://localhost:3000
